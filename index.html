@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Задачи 1–6 на DOM</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Задача 1 -->
+  <section class="task-card">
+    <h2 class="task-title">Задача 1. Переключатель темы</h2>
+    <button id="theme-btn" type="button">Тёмная тема</button>
+  </section>
+
+  <!-- Задача 2 -->
+  <section class="task-card">
+    <h2 class="task-title">Задача 2. Счётчик символов</h2>
+    <input id="text-input" type="text" placeholder="Введите текст..." />
+    <p id="counter">Введено: 0 / 100</p>
+  </section>
+
+  <!-- Задача 3 -->
+  <section class="task-card">
+    <h2 class="task-title">Задача 3. Список дел</h2>
+    <div class="todo-row">
+      <input id="todo-input" type="text" placeholder="Новая задача..." />
+      <button id="add-btn" type="button">Добавить</button>
+    </div>
+    <ul id="todo-list"></ul>
+  </section>
+
+  <!-- Задача 4 -->
+  <section class="task-card">
+    <h2 class="task-title">Задача 4. Фильтр карточек</h2>
+    <input id="search-input" type="search" placeholder="Поиск фрукта..." />
+    <div class="cards">
+      <div class="card">Ирга</div>
+      <div class="card">Банан</div>
+      <div class="card">Авокадо</div>
+      <div class="card">Юдзу</div>
+      <div class="card">Кумкват</div>
+      <div class="card">Алыча</div>
+    </div>
+  </section>
+
+  <!-- Задача 5 -->
+  <section class="task-card">
+    <h2 class="task-title">Задача 5. Галерея с увеличением</h2>
+    <div class="gallery">
+      <div class="thumbs">
+        <img class="thumb active" src="https://avatars.avto.ru/get-autoru-vos/19815194/219b11114584c7fc8cd71bf09f68ba28/1200x900" alt="Porsche911 green" />
+        <img class="thumb" src="https://avatars.avto.ru/get-autoru-vos/5662943/b85f3e86a8bae13a3e6e2bf19a548149/1200x900" alt="Porsche911 yellow" />
+        <img class="thumb" src="https://avatars.avto.ru/get-autoru-vos/6014934/7ee192b2beb038bcc326bf18079fd964/1200x900" alt="Porsche911 black" />
+      </div>
+
+      <div class="preview-box">
+        <img id="preview-img" src="https://avatars.avto.ru/get-autoru-vos/19815194/219b11114584c7fc8cd71bf09f68ba28/1200x900" alt="Porsche911 green" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Задача 6 -->
+  <section class="task-card">
+    <h2 class="task-title">Задача 6. Форма с валидацией</h2>
+    <form id="user-form" novalidate>
+      <div>
+        <label>
+          Имя:
+          <input id="name-input" type="text" />
+        </label>
+        <div id="name-error" class="error"></div>
+      </div>
+
+      <div>
+        <label>
+          Email:
+          <input id="email-input" type="email" />
+        </label>
+        <div id="email-error" class="error"></div>
+      </div>
+
+      <button type="submit">Отправить</button>
+      <div id="form-status" class="success"></div>
+    </form>
+  </section>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

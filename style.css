@@ -1,0 +1,247 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 18px;
+    background-color: #ffffff;
+    color: #000000;
+    transition: background-color 0.2s, color 0.2s;
+  }
+  
+  body.dark-theme {
+    background-color: #000000;
+    color: #ffffff;
+  }
+  
+  .task-card {
+    width: 100%;
+    max-width: 640px;
+    padding: 28px 24px;
+    border: 1.5px solid #000000;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  
+  body.dark-theme .task-card {
+    border-color: #ffffff;
+  }
+  
+  .task-title {
+    margin: 0 0 4px;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+  }
+  
+  input {
+    padding: 11px 14px;
+    font-size: 17px;
+    border: 1.5px solid #000000;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #000000;
+    outline: none;
+  }
+  
+  body.dark-theme input {
+    border-color: #ffffff;
+  }
+  
+  button {
+    padding: 11px 20px;
+    font-size: 17px;
+    border: 1.5px solid #000000;
+    border-radius: 8px;
+    background-color: #000000;
+    color: #ffffff;
+    cursor: pointer;
+  }
+  
+  body.dark-theme button {
+    border-color: #ffffff;
+    background-color: #ffffff;
+    color: #000000;
+  }
+  
+  /* Задача 1 */
+  #theme-btn {
+    background-color: #ffffff;
+    color: #000000;
+  }
+  
+  body.dark-theme #theme-btn {
+    background-color: #000000;
+    color: #ffffff;
+  }
+  
+  /* Задача 2 */
+  #text-input {
+    width: 100%;
+    max-width: 420px;
+  }
+  
+  #counter {
+    margin: 0;
+  }
+  
+  .over-limit {
+    color: #dc2626;
+    font-weight: 600;
+  }
+  
+  /* Задача 3 */
+  .todo-row {
+    width: 100%;
+    max-width: 440px;
+    display: flex;
+    gap: 10px;
+  }
+  
+  #todo-input {
+    flex: 1;
+    min-width: 0;
+  }
+  
+  #todo-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    max-width: 440px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  #todo-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    border: 1px solid currentColor;
+    border-radius: 8px;
+  }
+  
+  .delete-btn {
+    padding: 6px 12px;
+    font-size: 15px;
+    background-color: #ffffff;
+    color: #000000;
+  }
+  
+  body.dark-theme .delete-btn {
+    background-color: #000000;
+    color: #ffffff;
+  }
+  
+  /* Задача 4 */
+  #search-input {
+    width: 100%;
+    max-width: 440px;
+  }
+  
+  .cards {
+    width: 100%;
+    max-width: 480px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+  }
+  
+  .card {
+    padding: 16px;
+    text-align: center;
+    border: 1px solid currentColor;
+    border-radius: 8px;
+  }
+  
+  /* Задача 5 */
+  .gallery {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  
+  .thumbs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  
+  .thumb {
+    width: 132px;
+    height: 90px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 2px solid transparent;
+    border-radius: 8px;
+  }
+  
+  .thumb.active {
+    border-color: #000000;
+  }
+  
+  body.dark-theme .thumb.active {
+    border-color: #ffffff;
+  }
+  
+  .preview-box {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  #preview-img {
+    width: 100%;
+    max-width: 560px;
+    max-height: 400px;
+    object-fit: cover;
+    border: 1px solid currentColor;
+    border-radius: 8px;
+  }
+  
+  /* Задача 6 */
+  #user-form {
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  
+  #user-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  #user-form input {
+    width: 100%;
+  }
+  
+  .error {
+    color: #dc2626;
+    font-size: 15px;
+    min-height: 20px;
+    margin-top: 4px;
+  }
+  
+  .success {
+    font-weight: 600;
+    text-align: center;
+  }
